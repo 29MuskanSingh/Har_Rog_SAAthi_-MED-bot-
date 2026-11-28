@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAR-ROG SATHI (MedBot) — Handcrafted Health Guidance &amp; Disease Awareness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Kalam:wght@400;700&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css?v=6" />
+</head>
+<body>
+  <!-- Cute Positive Healthcare Doodles & Floating Sparkles Background -->
+  <div class="medical-bg-layer" aria-hidden="true">
+    <!-- Smiling Band-Aid Doodle (top-left) -->
+    <svg class="med-sketch cute-float-1 sketch-tl" viewBox="0 0 180 180" fill="none">
+      <g transform="rotate(-24 90 90)">
+        <rect x="26" y="62" width="128" height="56" rx="28" fill="#FFE4E6" stroke="#163B36" stroke-width="3"/>
+        <rect x="64" y="62" width="52" height="56" rx="8" fill="#FFFDF9" stroke="#163B36" stroke-width="2.5"/>
+        <circle cx="80" cy="84" r="3" fill="#163B36"/>
+        <circle cx="100" cy="84" r="3" fill="#163B36"/>
+        <path d="M84 96C87 100 93 100 96 96" stroke="#163B36" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="74" cy="91" r="4" fill="#FDA4AF"/>
+        <circle cx="106" cy="91" r="4" fill="#FDA4AF"/>
+        <circle cx="44" cy="82" r="2.5" fill="#FB7185"/>
+        <circle cx="44" cy="98" r="2.5" fill="#FB7185"/>
+        <circle cx="136" cy="82" r="2.5" fill="#FB7185"/>
+        <circle cx="136" cy="98" r="2.5" fill="#FB7185"/>
+      </g>
+    </svg>
+
+    <!-- Happy Heart Stethoscope & Sparkles (top-right) -->
+    <svg class="med-sketch cute-float-2 sketch-tr" viewBox="0 0 180 180" fill="none">
+      <path d="M44 36C44 68 44 92 70 104C96 116 116 94 116 62V36" stroke="#0D9488" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="44" cy="34" r="6" fill="#FEF08A" stroke="#163B36" stroke-width="2.5"/>
+      <circle cx="116" cy="34" r="6" fill="#FEF08A" stroke="#163B36" stroke-width="2.5"/>
+      <path d="M80 108V130C80 148 96 156 116 156C136 156 146 142 146 126V110" stroke="#0D9488" stroke-width="4" stroke-linecap="round"/>
+      <path d="M146 112C146 112 128 100 128 87C128 80 134 76 139 76C143 76 145 78 146 80C147 78 149 76 153 76C158 76 164 80 164 87C164 100 146 112 146 112Z" fill="#FDA4AF" stroke="#163B36" stroke-width="2.5"/>
+      <path d="M24 142L28 134L32 142L40 146L32 150L28 158L24 150L16 146Z" fill="#FDE047"/>
+    </svg>
+
+    <!-- Cheerful Smiling Capsule & Wellness Leaf (bottom-left) -->
+    <svg class="med-sketch cute-float-2 sketch-bl" viewBox="0 0 180 180" fill="none">
+      <g transform="rotate(18 90 90)">
+        <rect x="64" y="34" width="52" height="106" rx="26" fill="#A7F3D0" stroke="#163B36" stroke-width="3"/>
+        <path d="M64 87H116V114C116 128.36 104.36 140 90 140C75.64 140 64 128.36 64 114V87Z" fill="#BAE6FD" stroke="#163B36" stroke-width="3"/>
+        <circle cx="80" cy="64" r="3.2" fill="#163B36"/>
+        <circle cx="100" cy="64" r="3.2" fill="#163B36"/>
+        <path d="M84 74C87 78 93 78 96 74" stroke="#163B36" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="74" cy="70" r="3.5" fill="#FDA4AF"/>
+        <circle cx="106" cy="70" r="3.5" fill="#FDA4AF"/>
+      </g>
+    </svg>
+
+    <!-- Happy Medical Kit + Rainbow Sun (bottom-right) -->
+    <svg class="med-sketch cute-float-1 sketch-br" viewBox="0 0 180 180" fill="none">
+      <path d="M68 58V48C68 42.5 72.5 38 78 38H102C107.5 38 112 42.5 112 48V58" stroke="#163B36" stroke-width="3"/>
+      <rect x="34" y="58" width="112" height="84" rx="20" fill="#FEF9C3" stroke="#163B36" stroke-width="3"/>
+      <path d="M82 76H98V88H110V104H98V116H82V104H70V88H82V76Z" fill="#FB7185" stroke="#163B36" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="52" cy="120" r="4" fill="#FDA4AF"/>
+      <circle cx="128" cy="120" r="4" fill="#FDA4AF"/>
+    </svg>
+
+    <!-- Floating Positive Sparkles -->
+    <span class="pos-sparkle sp-1">✦</span>
+    <span class="pos-sparkle sp-2">♥</span>
+    <span class="pos-sparkle sp-3">✦</span>
+    <span class="pos-sparkle sp-4">✚</span>
+    <span class="pos-sparkle sp-5">♥</span>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home" data-nav="home">
+        <div class="brand-logo" aria-hidden="true">
+          <!-- Cute smiling heart care buddy -->
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <path d="M16 27.5C16 27.5 4.5 20.2 4.5 11.4C4.5 7.4 7.7 4.5 11.4 4.5C13.7 4.5 15.2 5.7 16 7.1C16.8 5.7 18.3 4.5 20.6 4.5C24.3 4.5 27.5 7.4 27.5 11.4C27.5 20.2 16 27.5 16 27.5Z" fill="#FDA4AF" stroke="#163B36" stroke-width="2.2" stroke-linejoin="round"/>
+            <circle cx="12.2" cy="13.5" r="1.4" fill="#163B36"/>
+            <circle cx="19.8" cy="13.5" r="1.4" fill="#163B36"/>
+            <path d="M13.5 17C14.5 18.4 17.5 18.4 18.5 17" stroke="#163B36" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">HAR-ROG SATHI</div>
+          <div class="brand-sub" data-i18n="brandSub">MedBot Clinical AI</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <button class="nav-btn active" data-nav="home" data-i18n="navHome">Home &amp; About</button>
+        <button class="nav-btn" data-nav="chat" data-i18n="navChat">AI Symptom Checker</button>
+        <button class="nav-btn" data-nav="hub" data-i18n="navHub">Disease Hub</button>
+        <button class="nav-btn" data-nav="insights" data-i18n="navInsights">AI Model Insights</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button class="lang-opt active" data-lang="en">EN</button>
+          <button class="lang-opt" data-lang="hi">हिंदी</button>
+        </div>
+        <button class="emergency-pill" id="openEmergencyBtn">
+          <span class="pulse-dot"></span>
+          <span data-i18n="emergencyBtn">Emergency 112 / 108</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- VIEW 1: HANDCRAFTED EDITORIAL LANDING PAGE & ABOUT US -->
+    <section id="view-home">
+      <div class="hero-section">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="hero-tag-row">
+              <span class="handwritten-stamp" data-i18n="heroBadge">Self-Hosted Custom ML • English, Hindi &amp; Hinglish</span>
+              <span class="hand-note inline-note" data-i18n="handHeroNote">100% locally trained — zero external APIs!</span>
+            </div>
+
+            <h1 class="hero-title" data-i18n-html="heroTitle">
+              Trusted First-Step Health Guidance,
+              <span class="sketch-highlight">Built for Every Household
+                <svg class="sketch-underline" viewBox="0 0 320 18" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M4 12C68 4 198 3 316 11" stroke="#D97706" stroke-width="4.5" stroke-linecap="round"/>
+                  <path class="draw-stroke delay" d="M22 16C110 11 225 11 298 15" stroke="#0F5243" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+
+            <p class="hero-desc" data-i18n="heroDesc">
+              Describe your symptoms naturally in English, Hindi, or Hinglish. HAR-ROG SATHI's locally trained clinical ML engine asks smart follow-up questions, screens emergency red flags instantly, and prepares a doctor-ready summary.
+            </p>
+
+            <div class="hero-cta">
+              <button class="btn btn-primary" data-nav="chat" data-i18n="heroCtaPrimary">Start Symptom Check →</button>
+              <button class="btn btn-secondary" data-nav="hub" data-i18n="heroCtaSecondary">Explore Disease Hub</button>
+              <a class="btn btn-ghost" href="#about-us" data-i18n="heroCtaAbout">About Us</a>
+            </div>
+
+            <!-- Handwritten Quick-Try Margin Bar -->
+            <div class="try-bar">
+              <div class="try-header-row">
+                <span class="hand-note" style="font-size:1.25rem" data-i18n="tryBarLabel">Try instant AI triage:</span>
+                <svg class="doodle-arrow" width="38" height="18" viewBox="0 0 38 18" fill="none" aria-hidden="true">
+                  <path d="M2 8C14 14 24 14 34 6M34 6L28 4M34 6L31 12" stroke="#0F5243" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="try-pills">
+                <button type="button" class="try-pill" data-try-en="I have high fever, pain behind eyes and severe joint pain for 3 days" data-try-hi="मुझे 3 दिन से तेज बुखार, आंखों के पीछे दर्द और जोड़ों में दर्द है" data-i18n="tryPill1">Fever &amp; Eye Pain</button>
+                <button type="button" class="try-pill" data-try-en="I have dry cough, sore throat and runny nose for 2 days" data-try-hi="मुझे 2 दिन से सूखी खांसी, गले में खराश और नाक बह रही है" data-i18n="tryPill2">Cough &amp; Cold</button>
+                <button type="button" class="try-pill" data-try-en="Stomach pain, vomiting and loose motions since morning" data-try-hi="सुबह से पेट में दर्द, उल्टी और दस्त हो रहे हैं" data-i18n="tryPill3">Stomach Upset</button>
+                <button type="button" class="try-pill try-pill-alert" data-try-en="Sudden severe chest pain and shortness of breath" data-try-hi="अचानक सीने में तेज दर्द और सांस फूल रही है" data-i18n="tryPill4">Red-Flag Demo</button>
+              </div>
+            </div>
+
+            <!-- Tactile Index-Card Stats Strip -->
+            <div class="stats-strip">
+              <div class="stat-box reveal delay-1">
+                <div class="stat-val count-up" id="heroStatDiseases" data-target="30" data-suffix="+">30+</div>
+                <div class="stat-lbl" data-i18n="statConditions">Conditions Modeled</div>
+              </div>
+              <div class="stat-box reveal delay-2">
+                <div class="stat-val count-up" id="heroStatSymptoms" data-target="55" data-suffix="+">55+</div>
+                <div class="stat-lbl" data-i18n="statSymptoms">Clinical Symptoms</div>
+              </div>
+              <div class="stat-box reveal delay-3">
+                <div class="stat-val count-up" data-target="100" data-suffix="%">100%</div>
+                <div class="stat-lbl" data-i18n="statLocal">Self-Trained AI</div>
+              </div>
+              <div class="stat-box reveal delay-4">
+                <div class="stat-val">&lt;50ms</div>
+                <div class="stat-lbl" data-i18n="statLatency">Triage Speed</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cute Care-Buddy & Clinical Clipboard Preview -->
+          <div class="hero-visual">
+            <div class="hero-visual-toprow">
+              <!-- Animated Dr. Sathi Wellness Mascot -->
+              <div class="mascot-corner">
+                <svg class="mascot-buddy" width="70" height="70" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                  <!-- Nurse / Care Cap -->
+                  <path d="M30 28C30 19 38 14 50 14C62 14 70 19 70 28Z" fill="#FFFDF9" stroke="#163B36" stroke-width="2.6" stroke-linejoin="round"/>
+                  <path d="M47 18H53V22H57V26H53V30H47V26H43V22H47V18Z" fill="#FB7185"/>
+                  <!-- Cute Mint Heart-Pill Body -->
+                  <rect x="24" y="27" width="52" height="58" rx="26" fill="#A7F3D0" stroke="#163B36" stroke-width="2.8"/>
+                  <path d="M24 58H76V59C76 73.36 64.36 85 50 85C35.64 85 24 73.36 24 59V58Z" fill="#BAE6FD" stroke="#163B36" stroke-width="2.8"/>
+                  <!-- Blinking Eyes & Smile -->
+                  <ellipse class="mascot-eye" cx="40" cy="45" rx="3.2" ry="3.8" fill="#163B36"/>
+                  <ellipse class="mascot-eye" cx="60" cy="45" rx="3.2" ry="3.8" fill="#163B36"/>
+                  <circle cx="33" cy="50" r="4.2" fill="#FDA4AF" opacity="0.85"/>
+                  <circle cx="67" cy="50" r="4.2" fill="#FDA4AF" opacity="0.85"/>
+                  <path d="M44 51C46.5 55.5 53.5 55.5 56 51" stroke="#163B36" stroke-width="2.5" stroke-linecap="round"/>
+                  <!-- Waving Cute Arm -->
+                  <path class="mascot-wave" d="M76 53C85 48 89 41 85 35" stroke="#163B36" stroke-width="4" stroke-linecap="round"/>
+                  <circle class="mascot-wave" cx="85" cy="35" r="4.5" fill="#FEF08A" stroke="#163B36" stroke-width="2"/>
+                  <!-- Stethoscope Collar -->
+                  <path d="M35 61C38 69 44 72 50 72C56 72 62 69 65 61" stroke="#0F766E" stroke-width="2.6" stroke-linecap="round"/>
+                  <circle cx="50" cy="74" r="4.2" fill="#FEF08A" stroke="#163B36" stroke-width="2"/>
+                </svg>
+                <div class="mascot-speech" data-i18n="mascotBubble">Calm, caring &amp; clear guidance! ✨</div>
+              </div>
+
+              <div class="sticky-note sticky-top">
+                <span class="bandaid-tape" aria-hidden="true"></span>
+                <span class="hand-note" id="fpCvBadge" data-i18n="fpCv">5-Fold CV Macro-F1: 93.7%</span>
+              </div>
+            </div>
+
+            <div class="clipboard-wrap">
+              <div class="clipboard-clip" aria-hidden="true">
+                <span class="clip-ring"></span>
+              </div>
+
+              <div class="hero-preview">
+                <div class="preview-header">
+                  <div style="display:flex;align-items:center;gap:0.55rem">
+                    <svg class="ecg-svg" width="42" height="22" viewBox="0 0 44 22" fill="none" aria-hidden="true">
+                      <path class="ecg-path" d="M1 12 H9 L13 4 L17 19 L21 8 L24 12 H43" stroke="#0F5243" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <strong class="serif-label" data-i18n="previewTitle">Live Clinical Triage Preview</strong>
+                  </div>
+                  <span class="rubber-stamp triage-moderate" id="previewBadgeEl" data-i18n="previewBadge">Moderate Priority</span>
+                </div>
+
+                <!-- Interactive Scenario Switcher Tabs -->
+                <div class="preview-tabs" role="tablist">
+                  <button type="button" class="preview-tab active" data-scenario="dengue" data-i18n="scenDengue">Dengue Triage</button>
+                  <button type="button" class="preview-tab" data-scenario="hindi" data-i18n="scenHindi">Hindi / Hinglish</button>
+                  <button type="button" class="preview-tab" data-scenario="emergency" data-i18n="scenEmergency">Red-Flag Alert</button>
+                </div>
+
+                <div id="previewDynamicWrap" class="preview-stage">
+                  <div class="patient-quote-box">
+                    <span class="hand-note quote-tag" data-i18n="patientSaidTag">Patient note:</span>
+                    <div class="preview-user-msg" id="previewQueryEl" data-i18n="previewQuery">
+                      "Mujhe 3 din se tez bukhar, aankhon ke peeche dard aur jodon mein dard hai."
+                    </div>
+                  </div>
+
+                  <div class="preview-card ruled-paper" id="previewCardEl">
+                    <div class="chip-row" id="previewChipsEl" style="margin-top:0">
+                      <span class="sym-chip" data-i18n="prevSym1">High Fever</span>
+                      <span class="sym-chip" data-i18n="prevSym2">Pain Behind Eyes</span>
+                      <span class="sym-chip" data-i18n="prevSym3">Severe Joint Pain</span>
+                    </div>
+                    <div style="margin:0.75rem 0" id="previewCondWrap">
+                      <div class="cond-top">
+                        <span class="cond-name" id="previewCondEl" data-i18n="prevCond">Dengue Fever (Suspected)</span>
+                        <span class="cond-conf" id="previewConfEl">97.5%</span>
+                      </div>
+                      <div class="conf-bar-bg"><div class="conf-bar-fill animated-bar" id="previewBarEl" style="width:97.5%"></div></div>
+                    </div>
+                    <div class="safety-box" id="previewSafetyEl" style="margin-top:0.5rem" data-i18n="prevSafety">
+                      Safety Guardrail: Avoid Ibuprofen/Aspirin (NSAIDs) in suspected Dengue due to bleeding risk. Stay hydrated with ORS &amp; get a CBC/NS1 test.
+                    </div>
+                    <div class="preview-footer-bar">
+                      <span class="preview-latency" id="previewLatencyEl">Live ML Inference</span>
+                      <button type="button" class="preview-run-btn" id="previewRunLiveBtn" data-i18n="previewRunBtn">Test in Checker →</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sticky-note sticky-bottom">
+              <span class="tape-strip" aria-hidden="true"></span>
+              <span class="hand-note" data-i18n="fpGuard">Negation-Aware Red-Flag Guardrail</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hand-drawn wavy ink divider -->
+      <div class="wavy-divider" aria-hidden="true">
+        <svg viewBox="0 0 1200 28" fill="none" preserveAspectRatio="none">
+          <path d="M0 14 Q 30 2 60 14 T 120 14 T 180 14 T 240 14 T 300 14 T 360 14 T 420 14 T 480 14 T 540 14 T 600 14 T 660 14 T 720 14 T 780 14 T 840 14 T 900 14 T 960 14 T 1020 14 T 1080 14 T 1140 14 T 1200 14" stroke="#16302B" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="6 6"/>
+        </svg>
+      </div>
+
+      <!-- How It Works: Staggered Notebook Field-Guide -->
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="hand-note kicker-note" data-i18n="howKicker">Clinical AI Architecture</div>
+          <h2 class="section-title" data-i18n="howTitle">How HAR-ROG SATHI Works</h2>
+          <p class="section-sub" data-i18n="howSub">Powered by custom-trained machine learning models, negation-aware NLP, and information-gain questioning—no black-box API guesswork.</p>
+        </div>
+
+        <div class="notebook-steps">
+          <div class="feature-card note-tilt-left reveal delay-1">
+            <div class="step-ribbon">
+              <span class="hand-step">Step 01</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19h16M5 15l9-9 4 4-9 9H5v-4z"/></svg>
+            </div>
+            <h3 data-i18n="step1Title">Multilingual NLP &amp; Negation</h3>
+            <p data-i18n="step1Desc">Understands English, Hindi &amp; Hinglish with typo recovery while distinguishing active symptoms from negated ones ("no chest pain").</p>
+          </div>
+
+          <div class="feature-card note-tilt-right reveal delay-2">
+            <div class="step-ribbon">
+              <span class="hand-step">Step 02</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 2-2.5 2-2.5 4M12 17.5h.01"/></svg>
+            </div>
+            <h3 data-i18n="step2Title">Entropy Follow-Up Questions</h3>
+            <p data-i18n="step2Desc">When initial symptoms overlap, an information-gain engine asks the 2 most informative clarifying questions via quick-tap chips.</p>
+          </div>
+
+          <div class="feature-card note-tilt-left reveal delay-3">
+            <div class="step-ribbon">
+              <span class="hand-step">Step 03</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19V5M4 19h16M8 15l4-5 3 3 4-6"/></svg>
+            </div>
+            <h3 data-i18n="step3Title">Explainable ML Triage</h3>
+            <p data-i18n="step3Desc">Benchmarked classifiers return Top-3 aligned conditions with confidence bars, exact symptom attribution, and urgency scoring.</p>
+          </div>
+
+          <div class="feature-card note-tilt-right reveal delay-4">
+            <div class="step-ribbon">
+              <span class="hand-step">Step 04</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/><path d="M9.5 12l2 2 3.5-4"/></svg>
+            </div>
+            <h3 data-i18n="step4Title">Red-Flag &amp; OTC Guardrails</h3>
+            <p data-i18n="step4Desc">Immediate emergency alerts for critical symptoms plus condition-specific medication warnings and printable doctor summaries.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Public Health Spotlight Strip (Dynamically populated from /api/diseases) -->
+      <div class="spotlight-section">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="hand-note kicker-note" data-i18n="spotKicker">Preventive Care Spotlight</div>
+            <h2 class="section-title" data-i18n="spotTitle">Common Conditions We Help Screen &amp; Prevent</h2>
+            <p class="section-sub" data-i18n="spotSub">Explore bilingual early warning signs, hygiene checklists, and myth-busting facts curated for Indian primary care.</p>
+          </div>
+          <div class="grid-4" id="spotlightGrid"></div>
+        </div>
+      </div>
+
+      <!-- About Us & Mission (Journal Editorial Spread) -->
+      <div id="about-us" class="about-section">
+        <div class="container">
+          <div class="grid-2" style="align-items:center">
+            <div class="reveal">
+              <div class="hand-note kicker-note" data-i18n="aboutKicker">About Us • Our Mission</div>
+              <h2 class="section-title" data-i18n="aboutTitle">Bridging the Primary Care Information Gap</h2>
+              <p class="section-sub" style="margin-bottom:1rem" data-i18n="aboutP1">
+                Across India, millions of families face a difficult choice when sudden symptoms strike at night or in semi-urban &amp; rural communities: ignore warning signs too long, rely on unverified advice, or self-medicate unsafely.
+              </p>
+              <p class="section-sub" data-i18n="aboutP2">
+                HAR-ROG SATHI ("Every Illness's Companion") was built to provide calm, structured, bilingual health literacy—helping people recognize red flags early, prepare clear symptom timelines for physicians, and fight common health myths with evidence-aligned guidance.
+              </p>
+              <div class="hand-signature" data-i18n="aboutSignature">— Built for safer primary care literacy across India</div>
+            </div>
+
+            <div class="about-box pinned-pad reveal delay-2">
+              <span class="tape-strip wide" aria-hidden="true"></span>
+              <h3 class="serif-commit-title" data-i18n="aboutCommitTitle">Our Clinical Safety &amp; Accessibility Commitments</h3>
+              <ul class="pillar-list">
+                <li>
+                  <span class="check-dot">✓</span>
+                  <span data-i18n-html="pillar1"><strong>Educational Guidance, Never Diagnosis:</strong> Transparent confidence scores and mandatory physician-first framing.</span>
+                </li>
+                <li>
+                  <span class="check-dot">✓</span>
+                  <span data-i18n-html="pillar2"><strong>Voice &amp; Regional Inclusivity:</strong> Built-in Hindi/English voice input and read-aloud support for effortless accessibility.</span>
+                </li>
+                <li>
+                  <span class="check-dot">✓</span>
+                  <span data-i18n-html="pillar3"><strong>Zero-Prescription Guardrail:</strong> Never prescribes antibiotics or dosages; highlights dangerous OTC pitfalls like NSAIDs in Dengue.</span>
+                </li>
+                <li>
+                  <span class="check-dot">✓</span>
+                  <span data-i18n-html="pillar4"><strong>Privacy-First Local Storage:</strong> Sessions stay in local SQLite storage with instant one-click history deletion.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Call-To-Action Banner -->
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <div class="hand-note" style="color:#FDE68A;font-size:1.3rem;margin-bottom:0.2rem" data-i18n="ctaHandNote">Ready when you need clarity</div>
+            <h2 data-i18n="ctaBannerTitle">Ready for Clear, Structured Health Guidance?</h2>
+            <p data-i18n="ctaBannerSub">Start a private bilingual symptom check or inspect our custom-trained ML benchmarks.</p>
+          </div>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap">
+            <button class="btn btn-cta-white" data-nav="chat" data-i18n="ctaBannerBtn">Launch Symptom Checker →</button>
+            <button class="btn btn-cta-outline" data-nav="insights" data-i18n="ctaBannerInsights">View AI Benchmarks</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: AI SYMPTOM CHECKER -->
+    <section id="view-chat" class="hidden">
+      <div class="chat-layout">
+        <!-- Left Sidebar -->
+        <aside class="chat-sidebar">
+          <button class="btn btn-primary" id="newChatBtn" style="width:100%" data-i18n="newChatBtn">+ New Consultation</button>
+
+          <!-- Patient Risk Context -->
+          <div class="context-card">
+            <div class="sidebar-section-title" data-i18n="patientContextTitle">Patient Context (Optional)</div>
+            <div class="context-row">
+              <label class="context-label" for="ctxAge" data-i18n="ageLabel">Age Group</label>
+              <select id="ctxAge" class="context-select">
+                <option value="adult" data-i18n="ageAdult">Adult (13–59 yrs)</option>
+                <option value="child" data-i18n="ageChild">Child (0–12 yrs)</option>
+                <option value="elderly" data-i18n="ageElderly">Elderly (60+ yrs)</option>
+              </select>
+            </div>
+            <div class="context-row">
+              <label class="context-label" style="display:flex;align-items:center;gap:0.4rem;cursor:pointer">
+                <input type="checkbox" id="ctxPregnant" />
+                <span data-i18n="pregnantLabel">Pregnant</span>
+              </label>
+            </div>
+            <div class="context-row">
+              <span class="context-label" data-i18n="chronicLabel">Existing Conditions</span>
+              <div class="chronic-pills" id="chronicPills">
+                <button type="button" class="chronic-pill" data-cond="diabetes" data-i18n="condDiabetes">Diabetes</button>
+                <button type="button" class="chronic-pill" data-cond="hypertension" data-i18n="condBP">High BP</button>
+                <button type="button" class="chronic-pill" data-cond="asthma" data-i18n="condAsthma">Asthma</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Prompts -->
+          <div>
+            <div class="sidebar-section-title" data-i18n="quickPromptsTitle">Quick Symptom Prompts</div>
+            <div class="quick-prompt-list" id="quickPromptsList"></div>
+          </div>
+
+          <!-- Saved Consultations -->
+          <div style="flex:1;min-height:100px">
+            <div class="sidebar-section-title" data-i18n="historyTitle">Saved Consultations</div>
+            <div class="session-list" id="sessionList"></div>
+          </div>
+        </aside>
+
+        <!-- Chat Main Workspace -->
+        <section class="chat-main">
+          <div class="chat-header">
+            <div>
+              <h2 id="chatSessionTitle" style="font-size:1.05rem;font-weight:800" data-i18n="defaultChatTitle">New Health Consultation</h2>
+              <div style="font-size:0.78rem;color:var(--slate-500)" data-i18n="chatSub">Custom ML Triage Engine • Educational Guidance Only</div>
+            </div>
+            <div style="display:flex;gap:0.5rem">
+              <button class="btn btn-secondary btn-sm" id="exportSummaryBtn" data-i18n="summaryBtn">Doctor Visit Summary</button>
+            </div>
+          </div>
+
+          <div id="activeSessionBar" class="active-session-bar hidden"></div>
+
+          <div class="chat-messages" id="chatMessages"></div>
+
+          <form class="chat-composer" id="chatForm">
+            <button type="button" class="icon-btn" id="voiceBtn" title="Speak Symptoms (EN/HI)">🎙️</button>
+            <textarea
+              id="chatInput"
+              class="chat-input"
+              rows="1"
+              placeholder="Describe your symptoms (e.g., high fever, body ache for 2 days...)"
+            ></textarea>
+            <button type="submit" class="btn btn-primary" id="sendBtn" data-i18n="sendBtn">Analyze</button>
+          </form>
+        </section>
+      </div>
+    </section>
+
+    <!-- VIEW 3: DISEASE AWARENESS HUB -->
+    <section id="view-hub" class="hidden">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:1.5rem">
+          <div class="hand-note kicker-note" data-i18n="hubKicker">Preventive Public Health</div>
+          <h2 class="section-title" data-i18n="hubTitle">Disease Awareness &amp; Prevention Hub</h2>
+          <p class="section-sub" data-i18n="hubSub">Learn early warning signs, hygiene checklists, and evidence-backed Myths vs. Facts in English &amp; Hindi.</p>
+        </div>
+
+        <div class="hub-toolbar">
+          <input type="search" id="hubSearch" class="search-input" placeholder="Search diseases, symptoms, prevention..." />
+          <div class="filter-pills" id="hubFilters">
+            <button class="filter-pill active" data-cat="all" data-i18n="catAll">All</button>
+            <button class="filter-pill" data-cat="vector_borne" data-i18n="catVector">Mosquito-Borne</button>
+            <button class="filter-pill" data-cat="water_borne" data-i18n="catWater">Water-Borne</button>
+            <button class="filter-pill" data-cat="respiratory" data-i18n="catResp">Respiratory</button>
+            <button class="filter-pill" data-cat="chronic" data-i18n="catChronic">Chronic</button>
+            <button class="filter-pill" data-cat="skin" data-i18n="catSkin">Skin</button>
+          </div>
+        </div>
+
+        <div class="grid-2" id="hubGrid"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: AI MODEL INSIGHTS -->
+    <section id="view-insights" class="hidden">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:1.5rem">
+          <div class="hand-note kicker-note" data-i18n="insKicker">ML Transparency &amp; Benchmarks</div>
+          <h2 class="section-title" data-i18n="insTitle">Custom-Trained AI Model Insights</h2>
+          <p class="section-sub" data-i18n="insSub">Live evaluation metrics from our self-hosted training pipeline—strictly split prior to preprocessing with 5-fold cross-validation.</p>
+        </div>
+        <div id="insightsContent"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Persistent Medical Disclaimer Footer -->
+  <footer class="disclaimer-footer" data-i18n-html="footerDisclaimer">
+    <strong>Medical Disclaimer:</strong> HAR-ROG SATHI is an AI-powered educational health awareness system and does <strong>not</strong> provide a medical diagnosis or replace a licensed physician. In emergencies, call <strong>112</strong> or <strong>108</strong> immediately.
+  </footer>
+
+  <!-- Emergency Helpline Modal -->
+  <div class="modal-backdrop hidden" id="emergencyModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 style="color:#991B1B;font-size:1.25rem;font-family:var(--font-serif)" data-i18n="emModalTitle">Emergency Helplines (India)</h3>
+        <button class="btn btn-secondary btn-sm" id="closeEmergencyBtn">✕</button>
+      </div>
+      <p style="font-size:0.88rem;color:var(--slate-600);margin-bottom:1rem" data-i18n="emModalDesc">
+        If you or someone nearby has chest pain, difficulty breathing, unconsciousness, severe bleeding, seizures, or sudden one-sided weakness, seek immediate emergency medical care.
+      </p>
+      <div class="helpline-row">
+        <div><strong data-i18n="em112">National Emergency Response</strong><div style="font-size:0.8rem;color:var(--slate-500)">Police, Fire &amp; Medical</div></div>
+        <a href="tel:112" class="helpline-num" style="text-decoration:none">112</a>
+      </div>
+      <div class="helpline-row">
+        <div><strong data-i18n="em108">Ambulance Service</strong><div style="font-size:0.8rem;color:var(--slate-500)">24x7 Emergency Medical Transport</div></div>
+        <a href="tel:108" class="helpline-num" style="text-decoration:none">108</a>
+      </div>
+      <div class="helpline-row">
+        <div><strong data-i18n="em104">State Health Helpline</strong><div style="font-size:0.8rem;color:var(--slate-500)">Medical Advice &amp; PHC Guidance</div></div>
+        <a href="tel:104" class="helpline-num" style="text-decoration:none">104</a>
+      </div>
+      <div class="helpline-row">
+        <div><strong data-i18n="em14416">Tele-MANAS Mental Health</strong><div style="font-size:0.8rem;color:var(--slate-500)">24x7 Toll-Free Crisis Support</div></div>
+        <a href="tel:14416" class="helpline-num" style="text-decoration:none">14416</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Doctor Visit Summary Modal -->
+  <div class="modal-backdrop hidden" id="summaryModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 style="font-size:1.22rem;color:var(--teal-dark);font-family:var(--font-serif)" data-i18n="sumModalTitle">Doctor Visit Pre-Consultation Summary</h3>
+        <button class="btn btn-secondary btn-sm" id="closeSummaryBtn">✕</button>
+      </div>
+      <div id="summaryBody" style="font-size:0.9rem"></div>
+      <div style="display:flex;gap:0.6rem;margin-top:1.1rem;justify-content:flex-end">
+        <button class="btn btn-secondary btn-sm" id="copySummaryBtn" data-i18n="copySummary">Copy Summary</button>
+        <button class="btn btn-primary btn-sm" id="printSummaryBtn" data-i18n="printSummary">Print / Save PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=5"></script>
+</body>
+</html>

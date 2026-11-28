@@ -1,0 +1,169 @@
+{
+  "dataset": {
+    "total_samples": 4200,
+    "train_samples": 3360,
+    "test_samples": 840,
+    "num_diseases": 30,
+    "num_symptoms": 56,
+    "languages": {
+      "en": 2039,
+      "hinglish": 1209,
+      "hi": 952
+    }
+  },
+  "symptom_classifier": {
+    "selected_model": "LogisticRegression (L2)",
+    "benchmarks": [
+      {
+        "model": "LogisticRegression (L2)",
+        "cv_macro_f1_mean": 0.9373,
+        "cv_macro_f1_std": 0.0091,
+        "test_accuracy": 0.9429,
+        "test_macro_f1": 0.9427,
+        "test_top3_accuracy": 0.9988,
+        "test_log_loss": 0.1623,
+        "train_seconds": 0.108,
+        "inference_ms_per_sample": 0.0017
+      },
+      {
+        "model": "Calibrated LinearSVC",
+        "cv_macro_f1_mean": 0.9364,
+        "cv_macro_f1_std": 0.0098,
+        "test_accuracy": 0.9357,
+        "test_macro_f1": 0.935,
+        "test_top3_accuracy": 0.9988,
+        "test_log_loss": 0.2067,
+        "train_seconds": 0.586,
+        "inference_ms_per_sample": 0.0307
+      },
+      {
+        "model": "RandomForest (250 trees)",
+        "cv_macro_f1_mean": 0.9073,
+        "cv_macro_f1_std": 0.0096,
+        "test_accuracy": 0.9131,
+        "test_macro_f1": 0.9119,
+        "test_top3_accuracy": 0.9976,
+        "test_log_loss": 0.6226,
+        "train_seconds": 0.522,
+        "inference_ms_per_sample": 0.1646
+      },
+      {
+        "model": "ComplementNB (Baseline)",
+        "cv_macro_f1_mean": 0.8583,
+        "cv_macro_f1_std": 0.0166,
+        "test_accuracy": 0.869,
+        "test_macro_f1": 0.8627,
+        "test_top3_accuracy": 0.9917,
+        "test_log_loss": 1.9132,
+        "train_seconds": 0.032,
+        "inference_ms_per_sample": 0.0029
+      }
+    ],
+    "per_class_sample_count": 30,
+    "lowest_f1_classes": [
+      {
+        "disease": "food_poisoning",
+        "precision": 0.75,
+        "recall": 0.643,
+        "f1": 0.692,
+        "support": 28
+      },
+      {
+        "disease": "gastroenteritis",
+        "precision": 0.688,
+        "recall": 0.786,
+        "f1": 0.733,
+        "support": 28
+      },
+      {
+        "disease": "influenza",
+        "precision": 0.833,
+        "recall": 0.893,
+        "f1": 0.862,
+        "support": 28
+      },
+      {
+        "disease": "dehydration_heat",
+        "precision": 0.923,
+        "recall": 0.857,
+        "f1": 0.889,
+        "support": 28
+      },
+      {
+        "disease": "allergic_rhinitis",
+        "precision": 1.0,
+        "recall": 0.821,
+        "f1": 0.902,
+        "support": 28
+      }
+    ]
+  },
+  "text_classifier": {
+    "model": "Dual TF-IDF (Word+Char) + LogisticRegression",
+    "test_accuracy": 0.8798,
+    "test_macro_f1": 0.8791,
+    "test_top3_accuracy": 0.9917,
+    "language_slices": {
+      "en": {
+        "samples": 408,
+        "accuracy": 0.8529,
+        "macro_f1": 0.8541
+      },
+      "hinglish": {
+        "samples": 248,
+        "accuracy": 0.9153,
+        "macro_f1": 0.9038
+      },
+      "hi": {
+        "samples": 184,
+        "accuracy": 0.8913,
+        "macro_f1": 0.8828
+      }
+    }
+  },
+  "triage_classifier": {
+    "selected_model": "GradientBoosting",
+    "benchmarks": [
+      {
+        "model": "LogisticRegression",
+        "test_accuracy": 0.9607,
+        "test_macro_f1": 0.9437,
+        "high_urgency_recall": 0.9106
+      },
+      {
+        "model": "RandomForest",
+        "test_accuracy": 1.0,
+        "test_macro_f1": 1.0,
+        "high_urgency_recall": 1.0
+      },
+      {
+        "model": "GradientBoosting",
+        "test_accuracy": 1.0,
+        "test_macro_f1": 1.0,
+        "high_urgency_recall": 1.0
+      }
+    ],
+    "confusion_matrix_labels": [
+      "low",
+      "moderate",
+      "high"
+    ],
+    "confusion_matrix": [
+      [
+        304,
+        0,
+        0
+      ],
+      [
+        0,
+        413,
+        0
+      ],
+      [
+        0,
+        0,
+        123
+      ]
+    ]
+  }
+}

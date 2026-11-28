@@ -1,0 +1,136 @@
+[
+  {
+    "id": "dengue",
+    "category": "vector_borne",
+    "title_en": "Dengue Fever",
+    "title_hi": "डेंगू बुखार",
+    "tag_en": "Monsoon & Vector-Borne",
+    "tag_hi": "मानसून व मच्छर जनित",
+    "overview_en": "Viral illness transmitted by daytime-biting Aedes aegypti mosquitoes, which breed in clean stagnant water around homes.",
+    "overview_hi": "एडीज एजिप्टी मच्छर के काटने से फैलने वाला वायरल बुखार। यह मच्छर दिन में काटता है और साफ जमा पानी में पनपता है।",
+    "early_signs_en": ["Sudden high fever (102–104°F)", "Severe pain behind the eyes", "Intense muscle & joint aches ('breakbone fever')", "Mild skin rash appearing on days 2–5"],
+    "early_signs_hi": ["अचानक तेज बुखार (102–104°F)", "आंखों के पीछे तेज दर्द", "मांसपेशियों और जोड़ों में अत्यधिक दर्द", "त्वचा पर लाल दाने या चकत्ते"],
+    "prevention_en": ["Empty and scrub water coolers, flower pot trays, and buckets weekly.", "Wear full-sleeve clothing and use mosquito repellents during daytime.", "Keep overhead water tanks tightly covered."],
+    "prevention_hi": ["कूलर, गमलों की ट्रे और टंकियों का पानी हर सप्ताह बदलें व साफ करें।", "दिन में पूरी बाजू के कपड़े पहनें और मच्छर रोधी क्रीम/स्प्रे का उपयोग करें।", "पानी की टंकियों को ढककर रखें।"],
+    "myths_vs_facts": [
+      {"myth_en": "Dengue mosquitoes bite only at night.", "fact_en": "Aedes mosquitoes bite primarily during early morning and late afternoon.", "myth_hi": "डेंगू का मच्छर केवल रात में काटता है।", "fact_hi": "एडीज मच्छर मुख्य रूप से सुबह और शाम के समय दिन में काटता है।"},
+      {"myth_en": "Any painkiller is safe for dengue fever.", "fact_en": "NSAIDs like Ibuprofen or Aspirin can worsen bleeding risk—only take doctor-approved medication.", "myth_hi": "डेंगू में कोई भी दर्द की गोली ले सकते हैं।", "fact_hi": "इबुप्रोफेन/एस्पिरिन जैसी दवाएं रक्तस्राव का खतरा बढ़ाती हैं—केवल डॉक्टर की सलाह से दवा लें।"}
+    ],
+    "when_to_seek_care_en": "Seek urgent hospital care for severe abdominal pain, persistent vomiting, bleeding gums/nose, or extreme lethargy.",
+    "when_to_seek_care_hi": "तेज पेट दर्द, लगातार उल्टी, मसूड़ों/नाक से खून या अत्यधिक कमजोरी होने पर तुरंत अस्पताल जाएं।"
+  },
+  {
+    "id": "malaria",
+    "category": "vector_borne",
+    "title_en": "Malaria",
+    "title_hi": "मलेरिया",
+    "tag_en": "Vector-Borne",
+    "tag_hi": "मच्छर जनित",
+    "overview_en": "Parasitic infection caused by Plasmodium parasites transmitted by female Anopheles mosquitoes, typically biting between dusk and dawn.",
+    "overview_hi": "प्लाज्मोडियम परजीवी के कारण होने वाला रोग, जो मादा एनोफिलीज मच्छर के काटने से फैलता है (मुख्यतः शाम से सुबह तक)।",
+    "early_signs_en": ["High fever arriving in cycles", "Intense chills and uncontrollable shivering", "Profuse sweating as fever drops", "Headache, nausea, and body ache"],
+    "early_signs_hi": ["बारी-बारी से आने वाला तेज बुखार", "तेज ठंड लगना और कंपकंपी", "बुखार उतरते समय बहुत पसीना आना", "सिरदर्द, मतली और बदन दर्द"],
+    "prevention_en": ["Sleep under insecticide-treated mosquito nets.", "Prevent stagnant rainwater puddles around homes and drains.", "Install wire mesh on windows and doors."],
+    "prevention_hi": ["कीटनाशक उपचारित मच्छरदानी के नीचे सोएं।", "घर के आसपास गड्ढों और नालियों में पानी जमा न होने दें।", "खिड़कियों और दरवाजों पर जाली लगवाएं।"],
+    "myths_vs_facts": [
+      {"myth_en": "Stopping malaria pills once fever goes away is fine.", "fact_en": "Stopping early allows parasites to survive and relapse—always finish the prescribed course.", "myth_hi": "बुखार उतरते ही मलेरिया की दवा बंद कर सकते हैं।", "fact_hi": "दवा बीच में छोड़ने से बीमारी दोबारा लौट सकती है—डॉक्टर द्वारा बताया पूरा कोर्स करें।"}
+    ],
+    "when_to_seek_care_en": "Get a blood test within 24 hours of fever with chills; seek emergency care for confusion, jaundice, or seizures.",
+    "when_to_seek_care_hi": "ठंड के साथ बुखार आने पर 24 घंटे के भीतर रक्त जांच कराएं; भ्रम, पीलिया या दौरे पर तुरंत अस्पताल जाएं।"
+  },
+  {
+    "id": "typhoid",
+    "category": "water_borne",
+    "title_en": "Typhoid & Water-Borne Illness",
+    "title_hi": "टाइफाइड और जल-जनित रोग",
+    "tag_en": "Food & Water Hygiene",
+    "tag_hi": "भोजन व जल स्वच्छता",
+    "overview_en": "Bacterial infection (Salmonella Typhi) spread through contaminated water, raw unwashed produce, or street food prepared in unhygienic conditions.",
+    "overview_hi": "दूषित पानी, बिना धुले फल-सब्जियों या अस्वच्छ भोजन से फैलने वाला जीवाणु संक्रमण।",
+    "early_signs_en": ["Gradually rising persistent fever", "Stomach pain or tenderness", "Loss of appetite and coated tongue", "Headache with constipation or loose stools"],
+    "early_signs_hi": ["धीरे-धीरे बढ़ने वाला लगातार बुखार", "पेट में दर्द या भारीपन", "भूख न लगना और कमजोरी", "सिरदर्द के साथ कब्ज या दस्त"],
+    "prevention_en": ["Drink boiled, RO-filtered, or chlorinated water.", "Wash hands with soap for 20 seconds before meals and after toilet use.", "Avoid uncovered cut fruits and ice from unknown water sources."],
+    "prevention_hi": ["उबला या साफ फिल्टर किया हुआ पानी ही पिएं।", "खाने से पहले और शौच के बाद साबुन से अच्छी तरह हाथ धोएं।", "खुले कटे फल और संदिग्ध बर्फ के सेवन से बचें।"],
+    "myths_vs_facts": [
+      {"myth_en": "A single Widal test proves active typhoid.", "fact_en": "Widal tests can stay positive from past exposure; doctors often prefer blood cultures or clinical correlation.", "myth_hi": "केवल विडाल टेस्ट से टाइफाइड पक्का हो जाता है।", "fact_hi": "विडाल टेस्ट पुरानी बीमारी से भी पॉजिटिव आ सकता है—सही जांच के लिए डॉक्टर से सलाह लें।"}
+    ],
+    "when_to_seek_care_en": "Consult a doctor if fever continues beyond 3 days; seek emergency care for severe rigid stomach pain or blood in stools.",
+    "when_to_seek_care_hi": "3 दिन से अधिक बुखार रहने पर डॉक्टर को दिखाएं; तेज पेट दर्द या मल में खून आने पर तुरंत अस्पताल जाएं।"
+  },
+  {
+    "id": "seasonal_flu",
+    "category": "respiratory",
+    "title_en": "Seasonal Flu & Viral Respiratory Care",
+    "title_hi": "मौसमी फ्लू और श्वसन देखभाल",
+    "tag_en": "Respiratory Health",
+    "tag_hi": "श्वसन स्वास्थ्य",
+    "overview_en": "Airborne droplets spread seasonal Influenza and viral colds rapidly in crowded spaces, classrooms, and public transport.",
+    "overview_hi": "छींकने या खांसने की बूंदों से मौसमी फ्लू और वायरल जुकाम तेजी से फैलते हैं।",
+    "early_signs_en": ["Fever, chills, and fatigue", "Dry or productive cough", "Sore throat and nasal congestion", "Body aches and headache"],
+    "early_signs_hi": ["बुखार, ठंड लगना और थकान", "सूखी या बलगम वाली खांसी", "गले में खराश और नाक बंद होना", "बदन दर्द और सिरदर्द"],
+    "prevention_en": ["Cover coughs/sneezes with elbow or tissue and wear a mask when symptomatic.", "Ventilate rooms and wash hands regularly.", "Annual flu vaccination is helpful for elderly, pregnant, and chronic-illness groups."],
+    "prevention_hi": ["खांसते/छींकते समय मुंह ढकें और बीमार होने पर मास्क पहनें।", "कमरे में हवा आने दें और नियमित हाथ धोएं।", "बुजुर्गों और अस्थमा/डायबिटीज रोगियों के लिए फ्लू टीकाकरण उपयोगी है।"],
+    "myths_vs_facts": [
+      {"myth_en": "Antibiotics cure colds and flu faster.", "fact_en": "Colds and flu are caused by viruses; antibiotics only treat bacterial infections and cause resistance if misused.", "myth_hi": "एंटीबायोटिक से जुकाम और फ्लू जल्दी ठीक होते हैं।", "fact_hi": "फ्लू वायरस से होता है; एंटीबायोटिक केवल बैक्टीरिया पर काम करती है।"}
+    ],
+    "when_to_seek_care_en": "Seek immediate care for shortness of breath, chest pain, persistent high fever, or wheezing.",
+    "when_to_seek_care_hi": "सांस फूलने, सीने में दर्द या लगातार तेज बुखार होने पर तुरंत चिकित्सक से मिलें।"
+  },
+  {
+    "id": "hypertension",
+    "category": "chronic",
+    "title_en": "Hypertension (High Blood Pressure)",
+    "title_hi": "उच्च रक्तचाप (हाई ब्लड प्रेशर)",
+    "tag_en": "Chronic Preventive Care",
+    "tag_hi": "दीर्घकालिक स्वास्थ्य",
+    "overview_en": "Often called a 'silent condition', untreated high blood pressure quietly strains blood vessels, heart, brain, and kidneys over years.",
+    "overview_hi": "इसे अक्सर 'साइलेंट कंडीशन' कहा जाता है क्योंकि बिना स्पष्ट लक्षणों के भी यह हृदय, मस्तिष्क और गुर्दों पर दबाव डालता है।",
+    "early_signs_en": ["Often no symptoms at all", "Occasional morning headache or dizziness", "Palpitations or blurred vision during spikes"],
+    "early_signs_hi": ["अक्सर कोई लक्षण नहीं दिखते", "कभी-कभी सुबह सिरदर्द या चक्कर आना", "बीपी बढ़ने पर घबराहट या धुंधला दिखना"],
+    "prevention_en": ["Limit salt intake to under 5g (1 teaspoon) daily and cut back on pickles/packaged snacks.", "Walk briskly 30 minutes daily and manage weight.", "Check blood pressure regularly after age 30."],
+    "prevention_hi": ["नमक का सेवन दिन में 5 ग्राम (1 चम्मच) से कम रखें; अचार व पैकेट स्नैक्स कम करें।", "रोज़ कम से कम 30 मिनट तेज चलें।", "30 वर्ष की आयु के बाद नियमित बीपी जांच कराएं।"],
+    "myths_vs_facts": [
+      {"myth_en": "You can stop BP tablets once readings become normal.", "fact_en": "Readings are normal because the medicine is working—never stop without medical supervision.", "myth_hi": "बीपी सामान्य होते ही दवा बंद की जा सकती है।", "fact_hi": "बीपी दवा की वजह से ही नियंत्रित है—डॉक्टर की सलाह के बिना दवा कभी बंद न करें।"}
+    ],
+    "when_to_seek_care_en": "Seek emergency care immediately if high BP is accompanied by chest pain, breathlessness, or sudden weakness/slurred speech.",
+    "when_to_seek_care_hi": "हाई बीपी के साथ सीने में दर्द, सांस फूलना या अचानक सुन्नपन होने पर तुरंत आपातकालीन चिकित्सा लें।"
+  },
+  {
+    "id": "diabetes",
+    "category": "chronic",
+    "title_en": "Diabetes & Blood Sugar Awareness",
+    "title_hi": "मधुमेह (डायबिटीज) जागरूकता",
+    "tag_en": "Metabolic Health",
+    "tag_hi": "मेटाबॉलिक स्वास्थ्य",
+    "overview_en": "Chronic condition where blood sugar stays elevated because the body doesn't produce enough insulin or cannot use it effectively.",
+    "overview_hi": "ऐसी स्थिति जिसमें शरीर इंसुलिन का सही उपयोग नहीं कर पाता या पर्याप्त इंसुलिन नहीं बनता, जिससे ब्लड शुगर बढ़ जाता है।",
+    "early_signs_en": ["Increased thirst and dry mouth", "Frequent urination (especially at night)", "Unexplained fatigue or weight loss", "Slow-healing wounds or blurred vision"],
+    "early_signs_hi": ["अत्यधिक प्यास लगना और मुंह सूखना", "बार-बार पेशाब आना (खासकर रात में)", "बिना कारण थकान या वजन घटना", "घाव देर से भरना या धुंधला दिखना"],
+    "prevention_en": ["Fill half your plate with fiber-rich vegetables and whole grains rather than refined flour/sugar.", "Stay physically active daily and maintain healthy waist circumference.", "Screen fasting blood glucose & HbA1c annually if you have family history."],
+    "prevention_hi": ["भोजन में मैदा व मीठे की जगह हरी सब्जियां, दालें और साबुत अनाज शामिल करें।", "प्रतिदिन व्यायाम करें और वजन नियंत्रित रखें।", "पारिवारिक इतिहास होने पर सालाना शुगर और HbA1c जांच कराएं।"],
+    "myths_vs_facts": [
+      {"myth_en": "Only eating sweets causes diabetes.", "fact_en": "Genetics, sedentary lifestyle, abdominal weight, and refined carbs all contribute.", "myth_hi": "केवल मीठा खाने से ही शुगर होती है।", "fact_hi": "आनुवंशिकता, कम शारीरिक गतिविधि, तनाव और अधिक वजन भी बड़े कारण हैं।"}
+    ],
+    "when_to_seek_care_en": "Seek urgent care if a diabetic person experiences vomiting, fruity breath odor, confusion, or severe low sugar (<70 mg/dL).",
+    "when_to_seek_care_hi": "लगातार उल्टी, भ्रम, या शुगर बहुत कम (<70 mg/dL) होने पर तुरंत चिकित्सा सहायता लें।"
+  },
+  {
+    "id": "fungal_skin",
+    "category": "skin",
+    "title_en": "Fungal Skin Infections & Hygiene",
+    "title_hi": "त्वचा के फंगल संक्रमण और स्वच्छता",
+    "tag_en": "Dermatology & Hygiene",
+    "tag_hi": "त्वचा स्वास्थ्य",
+    "overview_en": "Warm humid climates favor superficial fungal infections (ringworm/tinea) in skin folds, groin, feet, and waistlines.",
+    "overview_hi": "गर्म व नम मौसम में त्वचा की परतों में दाद (फंगल संक्रमण) तेजी से फैलता है।",
+    "early_signs_en": ["Ring-shaped red patches with scaly raised borders", "Persistent itching that worsens with sweat", "Spreading patches when treated with steroid creams"],
+    "early_signs_hi": ["उभरे हुए किनारों वाले गोल लाल चकत्ते", "पसीने में बढ़ने वाली तेज खुजली", "स्टेरॉयड क्रीम से और अधिक फैलने वाले दाने"],
+    "prevention_en": ["Dry skin thoroughly after bathing, especially skin folds.", "Avoid sharing towels, combs, or tight synthetic clothing.", "Wear breathable cotton undergarments and socks."],
+    "prevention_hi": ["नहाने के बाद शरीर (खासकर त्वचा की परतों) को अच्छी तरह सुखाएं।", "तौलिया, कपड़े और कंघी साझा न करें।", "ढीले सूती कपड़े पहनें।"],
+    "myths_vs_facts": [
+      {"myth_en": "Over-the-counter fairness or mixed steroid creams cure ringworm quickly.", "fact_en": "Mixed steroid creams suppress redness briefly but worsen deep fungal growth, causing stubborn tinea.", "myth_hi": "मेडिकल स्टोर की मिक्स स्टेरॉयड क्रीम से दाद जल्दी ठीक होता है।", "fact_hi": "स्टेरॉयड क्रीम से दाद दबकर और गंभीर हो जाता है—केवल डॉक्टर की बताई एंटीफंगल दवा ही लगाएं।"}
+    ],
+    "when_to_seek_care_en": "See a dermatologist/doctor if patches spread rapidly, ooze pus, or fail to clear after 2 weeks.",
+    "when_to_seek_care_hi": "दाने तेजी से फैलने, मवाद आने या 2 सप्ताह में ठीक न होने पर डॉक्टर को दिखाएं।"
+  }
+]
